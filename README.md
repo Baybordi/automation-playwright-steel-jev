@@ -22,10 +22,21 @@ Automated collection of documents (invoices/bills) from supplier portals, built 
 login → navigate → download → (unlock) → extract/classify (Qwen) → reconcile → save
 ```
 
+## Dashboard
+
+A **Streamlit** dashboard shows the pipeline, its parts and status:
+
+```bash
+streamlit run app.py
+```
+
+**Preview link** (private — opens for the owner when signed in):
+https://claude.ai/artifact/SRCf4nLHyuQaZc9bbDXduV
+
 ## Project layout
 
 ```
-config/suppliers.json   # which supplier, accounts, target folders (no secrets here)
+config/suppliers.json   # sample supplier: Total Energy (accounts, target folders; no secrets)
 src/config.py           # load env vars + config
 src/browser.py          # Playwright / Steel browser setup
 src/login.py            # supplier login (credentials from env)
