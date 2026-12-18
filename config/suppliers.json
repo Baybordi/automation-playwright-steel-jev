@@ -1,0 +1,13 @@
+{
+  "suppliers": [
+    {
+      "name": "SEFE Energy",
+      "login_url_env": "SUPPLIER_LOGIN_URL",
+      "doc_keywords": ["invoice", "bill", "statement"],
+      "allowed_extensions": [".pdf", ".xlsx", ".csv"],
+      "accounts": [
+        { "account_id": "EXAMPLE-001", "customer_folder": "CustomerA" }
+      ]
+    }
+  ]
+}
